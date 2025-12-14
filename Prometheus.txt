@@ -1,0 +1,24 @@
+npm i prom-client
+
+prometheus client is used for metrics collection like CPU utlization, memory availablity
+created an api /metrics which returns all the raw data of our server
+
+since this raw data is not readable by user directly for that
+we run a diff prometheus server which will scrape the information from our route /metrics
+and display them in readable format / will visualize it for us
+
+and prometheus runs on port 9090
+
+and run the prometheus server in a docker container by making a docker-compose.yaml file 
+and by running command docker compose up
+
+it will pull prometheus image and build our prom-client server
+
+and from the docker desktop if we click on the 9090:9090
+it will redirect us to the a webpage showing our metrics of server
+
+then navigate to status and target health 
+there we can see our target application 
+and it adds endpoint /metrics to the target by itself cuz its the default one
+
+Bydefault prometheus holds data for 15 days after that data is cleared

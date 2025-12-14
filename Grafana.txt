@@ -1,0 +1,25 @@
+Grafana is used to visualize the data scrapped by prometheus using graphs, charts and plots
+
+Grafana runs on port 3000
+Grafana interacts with prometheus and makes charts for us
+
+use this command to get grafana running
+docker run -d -p 3000:3000 --name=grafana grafana/grafana-oss
+
+id password for grafana while using first time is 
+admin admin
+
+then set the data source 
+select the service that u want to scrape data from 
+in this case select prometheus
+
+then create a dashboard
+we can create a dashboard on our own and we also have some prebuilt dashboards 
+like grafana node js dashboard on google 
+just copy the id of those dashboard
+
+and then go to create dashboard and click import dashboard
+and paste the id there eg: 11159 and select data source
+and click import 
+and this is how you will see it : Grafana dashboard.png
+
